@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Development has moved to [rbx-forge/kaji](https://github.com/rbx-forge/kaji/tree/main/tools/rbx-account).** This repository is archived. Its releases and documentation stay online, so existing installs and links keep working; new releases are published from kaji.
+
 # rbx-account
 
 Switch the Roblox account that Studio, or the Player with `--player`, is signed in as, from the command line, without opening either. Useful before a script that reads Studio's session, such as a [Lune](https://github.com/lune-org/lune) script using `getAuthCookie`, or any tool that borrows Studio's cookie.
